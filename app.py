@@ -13,7 +13,7 @@ import pathlib
 import streamlit as st
 
 import config
-from asr import transcribe_audio
+from speech_to_text import transcribe_audio
 from llm_agent import get_agent_response
 from tts import synthesize_speech
 

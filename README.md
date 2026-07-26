@@ -62,7 +62,7 @@ The response appears in chat and plays automatically
 Browser Microphone
         │
         ▼
-      asr.py
+      stt.py
         │
         │  Groq Whisper
         ▼
@@ -116,7 +116,7 @@ Generated MP3 Voice
 ```text
 nemetron-voice/
 ├── app.py
-├── asr.py
+├── stt.py
 ├── config.py
 ├── llm_agent.py
 ├── tools.py
@@ -134,7 +134,7 @@ nemetron-voice/
 | File | Purpose |
 |---|---|
 | `app.py` | Streamlit interface, session state, audio processing and conversation display |
-| `asr.py` | Sends recorded audio to Groq Whisper and returns transcription |
+| `stt.py` | Sends recorded audio to Groq Whisper and returns transcription |
 | `llm_agent.py` | Generates AI responses and handles tool calling |
 | `tts.py` | Converts the AI response into MP3 speech using ElevenLabs |
 | `tools.py` | Contains the time, weather and calculator tools |
